@@ -1,0 +1,16 @@
+﻿BEAuth/bin
+*.db
+*.db-shm
+*.db-wal
+.vs
+BEAuth/appsettings.json
+BEAuth/obj
+BEAuth/Properties/PublishProfiles
+BEAuth/.config
+.vscode
+AIECMSApi/Properties
+AIECMSApi/bin
+AIECMSApi/.config
+AIECMSApi/obj
+AIECMSApi/AIECMSApi.csproj.user
+AIECMSApi/AIECMSApi.csproj.Backup.tmp

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AIECMSApi", "AIECMSApi\AIECMSApi.csproj", "{B2F5DDB5-9D66-4B44-BF69-3CA721A6951C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2F5DDB5-9D66-4B44-BF69-3CA721A6951C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2F5DDB5-9D66-4B44-BF69-3CA721A6951C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2F5DDB5-9D66-4B44-BF69-3CA721A6951C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2F5DDB5-9D66-4B44-BF69-3CA721A6951C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C7BA0487-8B03-4184-9ABB-06523DDD0E6B}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+@AIECMSApi_HostAddress = http://localhost:5080
+
+GET {{AIECMSApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
